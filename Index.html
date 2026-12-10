@@ -1,44 +1,37 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Rajaguru | Portfolio</title>
+<title>Rajaguru Portfolio</title>
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
-body{
-font-family:Arial,sans-serif;
-background:#0f172a;color:white;
-line-height:1.6
+body{font-family:Arial,sans-serif;background:#0b1020;color:white;line-height:1.7}
+header{padding:20px 8%;background:#131b31;display:flex;justify-content:space-between;align-items:center}
+.logo{font-size:28px;color:#65e0dc;font-weight:bold}
+nav a{color:white;text-decoration:none;margin:10px}
+.hero{text-align:center;padding:100px 20px;background:linear-gradient(135deg,#14213d,#174b83)}
+.hero h1{font-size:48px;margin:15px}
+.hero h2{color:#65e0dc}
+.hero p{margin:15px}
+.btn{display:inline-block;background:#287be8;color:white;padding:12px 25px;border-radius:8px;text-decoration:none;margin-top:20px}
+section{padding:65px 10%;text-align:center}
+section h2{font-size:32px;color:#65e0dc;margin-bottom:20px}
+.cards{display:flex;justify-content:center;gap:20px;flex-wrap:wrap}
+.card{background:#192541;padding:25px;border-radius:12px;min-width:150px}
+.project{background:#192541;padding:25px;margin:15px auto;border-radius:12px;max-width:500px}
+footer{text-align:center;padding:25px;background:#131b31;color:#aaa}
+@media(max-width:600px){
+header{flex-direction:column}
+nav a{display:inline-block;font-size:13px;margin:5px}
+.hero h1{font-size:36px}
 }
-header{
-background:#111827;padding:20px;text-align:center
-}
-header h1{color:#38bdf8}
-nav a{
-color:white;text-decoration:none;margin:10px
-}
-section{
-padding:40px 20px;text-align:center
-}
-h2{color:#38bdf8;margin-bottom:20px}
-.card{
-background:#1e293b;padding:20px;margin:15px auto;
-border-radius:12px;max-width:600px
-}
-button{
-background:#38bdf8;padding:12px 20px;
-border:0;border-radius:8px;margin-top:15px
-}
-button a{color:#0f172a;text-decoration:none;font-weight:bold}
-footer{padding:20px;text-align:center;background:#111827}
 </style>
 </head>
 <body>
-
 <header>
-<h1>S. Rajaguru</h1>
-<p>IT Student | Aspiring Developer</p>
+<div class="logo">RAJAGURU.</div>
 <nav>
 <a href="#about">About</a>
 <a href="#skills">Skills</a>
@@ -47,49 +40,50 @@ footer{padding:20px;text-align:center;background:#111827}
 </nav>
 </header>
 
+<div class="hero">
+<p>WELCOME TO MY PORTFOLIO</p>
+<h1>S. Rajaguru</h1>
+<h2>Aspiring Web Developer</h2>
+<p>IT Student | Creative Thinker | Future Developer</p>
+<a href="#projects" class="btn">View My Projects</a>
+</div>
+
 <section id="about">
 <h2>About Me</h2>
-<div class="card">
-<p>Hello! I'm Rajaguru, an Information Technology student
-passionate about programming, web development and technology.
-I enjoy learning new skills and building creative projects.</p>
-</div>
+<p>I am an IT student passionate about technology and web development. I enjoy learning new skills and creating modern websites.</p>
 </section>
 
 <section id="skills">
 <h2>My Skills</h2>
-<div class="card">
-<p>HTML</p>
-<p>CSS</p>
-<p>Python</p>
-<p>Java</p>
-<p>Web Development</p>
+<div class="cards">
+<div class="card">HTML</div>
+<div class="card">CSS</div>
+<div class="card">JavaScript</div>
+<div class="card">Python</div>
 </div>
 </section>
 
 <section id="projects">
 <h2>My Projects</h2>
-<div class="card">
+<div class="project">
 <h3>Personal Portfolio</h3>
-<p>A website to showcase my skills, projects and learning journey.</p>
+<p>A responsive personal portfolio website.</p>
 </div>
-<div class="card">
-<h3>Python Projects</h3>
-<p>Simple Python programs developed for learning and practice.</p>
+<div class="project">
+<h3>To-Do List</h3>
+<p>A simple task management application.</p>
 </div>
 </section>
 
 <section id="contact">
 <h2>Contact Me</h2>
-<div class="card">
-<p>Email: Add your email here</p>
-<p>GitHub: 25it131-Rajaguru</p>
-</div>
+<p>Email: your.email@example.com</p>
+<p>GitHub: github.com</p>
+<p>LinkedIn: linkedin.com</p>
 </section>
 
 <footer>
-<p>© 2026 Rajaguru | My Portfolio</p>
+<p>© 2026 S. Rajaguru | All Rights Reserved</p>
 </footer>
-
 </body>
 </html>
